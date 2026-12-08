@@ -94,6 +94,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [act](https://github.com/nektos/act) – Run GitHub Actions locally for faster development and debugging.
 - [workflow-dispatch](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) – Manually trigger workflows via GitHub UI or API.
 - [cache](https://github.com/actions/cache) – Cache dependencies and build outputs for faster workflows.
+- [CreativePack HTML5 ZIP Optimizer](https://github.com/israeldi/creativepack-optimize-action) – Optimize PNG/JPEG assets in HTML5 advertising ZIPs and enforce whole-archive byte budgets; processing requires a subscribed CreativePack RapidAPI key.
 
 ## Templates & Boilerplates
 
