@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Setup Test Coverage with Codecov](https://github.com/codecov/codecov-action) – Upload coverage reports to Codecov.
 - [setup-java](https://github.com/actions/setup-java) – Setup Java and run Maven/Gradle builds.
 - [cypress-io/github-action](https://github.com/cypress-io/github-action) – Run Cypress end-to-end tests.
+- [StaticBox Staging Check](https://github.com/staticbox-co/staging-check-action) – Verify a release marker on an authorized staging page in a hosted Chrome browser.
 
 ## Deployment
 
