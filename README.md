@@ -94,6 +94,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [act](https://github.com/nektos/act) – Run GitHub Actions locally for faster development and debugging.
 - [workflow-dispatch](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) – Manually trigger workflows via GitHub UI or API.
 - [cache](https://github.com/actions/cache) – Cache dependencies and build outputs for faster workflows.
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on the best of 15+ compute providers, chosen per job on price and speed, with a one-line `runs-on` change.
 
 ## Templates & Boilerplates
 
