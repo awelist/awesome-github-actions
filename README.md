@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Setup Test Coverage with Codecov](https://github.com/codecov/codecov-action) – Upload coverage reports to Codecov.
 - [setup-java](https://github.com/actions/setup-java) – Setup Java and run Maven/Gradle builds.
 - [cypress-io/github-action](https://github.com/cypress-io/github-action) – Run Cypress end-to-end tests.
+- [agent-eval-action](https://github.com/rxlee123/agent-eval-action) – Compare recorded AI agent runs and fail the build on pass-rate regressions, cost budget overruns or p95 latency spikes.
 
 ## Deployment
 
