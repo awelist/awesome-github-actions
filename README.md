@@ -79,6 +79,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Linting & Code Quality
 
+- [limbslayer5/eaa-wcag-action](https://github.com/limbslayer5/eaa-wcag-action) – Zero-dependency MIT CLI and GitHub Action for WCAG 2.2 AA, EU EAA, and Consent Mode v2 static checks with SARIF 2.1.0 output.
 - [github/super-linter](https://github.com/github/super-linter) – All-in-one linter supporting multiple languages.
 - [reviewdog/action-eslint](https://github.com/reviewdog/action-eslint) – Run ESLint and add comments to pull requests.
 - [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) – Automate code formatting and create pull requests with changes.
