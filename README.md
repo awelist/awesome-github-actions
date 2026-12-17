@@ -61,6 +61,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Security
 
+- [CRAVigil EU CRA SBOM & KEV Check](https://github.com/zybric/cravigil-sbom-action) – MIT-licensed GitHub Action that scores CycloneDX/SPDX SBOMs against BSI TR-03183-2 and checks live ENISA EUVD, CISA KEV, and OSV.dev vulnerabilities with SARIF output.
 - [GitHub Code Scanning](https://docs.github.com/en/code-security/code-scanning) – Scan your codebase for vulnerabilities.
 - [trilom/file-changes-action](https://github.com/trilom/file-changes-action) – Detect file changes across branches or PRs.
 - [GitLeaks Action](https://github.com/gitleaks/gitleaks-action) – Scan repositories for secrets and keys.
