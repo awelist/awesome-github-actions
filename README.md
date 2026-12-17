@@ -61,6 +61,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Security
 
+- [DoraFolio EBA DORA RoI Validator](https://github.com/zybric/dorafolio-roi-action) – MIT-licensed, zero-dependency GitHub Action that validates EU DORA Register of Information (ITS 2024/2956) xBRL-CSV archives offline in CI with SARIF 2.1.0 output.
 - [GitHub Code Scanning](https://docs.github.com/en/code-security/code-scanning) – Scan your codebase for vulnerabilities.
 - [trilom/file-changes-action](https://github.com/trilom/file-changes-action) – Detect file changes across branches or PRs.
 - [GitLeaks Action](https://github.com/gitleaks/gitleaks-action) – Scan repositories for secrets and keys.
