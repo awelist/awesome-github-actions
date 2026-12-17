@@ -79,6 +79,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Linting & Code Quality
 
+- [AI PR Reviewer BYOK](https://github.com/mubarak-saeed/ai-pr-reviewer) – Zero-server GitHub Action that reviews pull requests with your own Gemini, OpenAI, or Anthropic API key, posting a summary and inline suggested changes.
 - [github/super-linter](https://github.com/github/super-linter) – All-in-one linter supporting multiple languages.
 - [reviewdog/action-eslint](https://github.com/reviewdog/action-eslint) – Run ESLint and add comments to pull requests.
 - [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) – Automate code formatting and create pull requests with changes.
