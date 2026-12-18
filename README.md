@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Setup Test Coverage with Codecov](https://github.com/codecov/codecov-action) – Upload coverage reports to Codecov.
 - [setup-java](https://github.com/actions/setup-java) – Setup Java and run Maven/Gradle builds.
 - [cypress-io/github-action](https://github.com/cypress-io/github-action) – Run Cypress end-to-end tests.
+- [Web Growth Guard Snapshot Gate](https://github.com/marketplace/actions/web-growth-guard-snapshot-gate) — Compare exported HTML with a reviewed baseline to catch unexpected noindex, canonical and hreflang changes in CI.
 
 ## Deployment
 
