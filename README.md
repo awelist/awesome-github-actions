@@ -94,6 +94,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [act](https://github.com/nektos/act) – Run GitHub Actions locally for faster development and debugging.
 - [workflow-dispatch](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) – Manually trigger workflows via GitHub UI or API.
 - [cache](https://github.com/actions/cache) – Cache dependencies and build outputs for faster workflows.
+- [WarmStash X-Ray](https://github.com/warmstash/xray) - Fail-open Linux flight recorder for GitHub Actions generating step summaries, interactive HTML/JSON reports, per-step bottleneck badges, 1 Hz resource timelines, and automatic failure autopsies.
 
 ## Templates & Boilerplates
 
