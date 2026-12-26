@@ -76,6 +76,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) – Deploy static sites to GitHub Pages.
 - [appleboy/ssh-action](https://github.com/appleboy/ssh-action) – SSH to remote servers and run commands.
 - [firebase/actions-hosting-deploy](https://github.com/firebase/actions-hosting-deploy) – Deploy to Firebase Hosting.
+- [upWatchly/verify-action](https://github.com/upWatchly/verify-action) – Run saved HTTP and Playwright checks after deployment and fail the job if a check fails or times out.
 
 ## Linting & Code Quality
 
