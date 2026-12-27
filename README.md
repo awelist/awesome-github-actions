@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## CI/CD Workflows
 
+- [BloodKit](https://github.com/z99wE/BloodKit) – GitHub Action + CLI that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT).
 - [CI/CD Templates (GitHub)](https://github.com/actions/starter-workflows) – Official GitHub starter workflows.
 - [Node.js CI](https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages) – CI for Node.js projects and npm publishing.
 - [Python CI Template](https://github.com/actions/starter-workflows/blob/main/ci/python-package.yml) – Run tests and lint for Python packages.
