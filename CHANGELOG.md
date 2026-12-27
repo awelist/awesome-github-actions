@@ -32,3 +32,8 @@ The goal is long-term structural consistency, reduced link rot, and improved con
 - Standard section layout (Contents, Sections, Related Lists).
 - Contribute and License sections.
 - Basic formatting conventions.
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, and CI release validation (MIT).
