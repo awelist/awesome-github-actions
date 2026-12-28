@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [github/super-linter](https://github.com/github/super-linter) – All-in-one linter supporting multiple languages.
 - [reviewdog/action-eslint](https://github.com/reviewdog/action-eslint) – Run ESLint and add comments to pull requests.
 - [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) – Automate code formatting and create pull requests with changes.
+- [Mine-FNL/skillmd-lint-action](https://github.com/Mine-FNL/skillmd-lint-action) – Docker-based GitHub Action that lints every SKILL.md in a repository with skillmd-lint and fails the job on error findings. Linux only.
 
 ## Automation
 
