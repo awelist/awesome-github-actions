@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010869955.svg)](https://doi.org/10.5281/zenodo.19673356)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010869955.svg)](https://doi.org/10.5281/zenodo.19673356)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -10,7 +10,7 @@
 
 GitHub Actions enables you to automate tasks across the software development lifecycle. This list is intended for developers, DevOps engineers, and open-source maintainers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -61,6 +61,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [GitHub Code Scanning](https://docs.github.com/en/code-security/code-scanning) – Scan your codebase for vulnerabilities.
 - [trilom/file-changes-action](https://github.com/trilom/file-changes-action) – Detect file changes across branches or PRs.
 - [GitLeaks Action](https://github.com/gitleaks/gitleaks-action) – Scan repositories for secrets and keys.
+- [ManifestSift](https://github.com/Ajayprakashk7/manifestsift) – GitHub Action and CLI for scanning MCP configurations and AI agent skills for security risks, with JSON, SARIF, and HTML reporting.
 
 ## Testing
 
@@ -80,6 +81,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [github/super-linter](https://github.com/github/super-linter) – All-in-one linter supporting multiple languages.
 - [reviewdog/action-eslint](https://github.com/reviewdog/action-eslint) – Run ESLint and add comments to pull requests.
 - [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) – Automate code formatting and create pull requests with changes.
+- [RepoReady](https://github.com/ozgungul09/RepoReady) – GitHub Action for checking repository structure, README setup guidance, and cross-platform filename conflicts.
 
 ## Automation
 
@@ -100,9 +102,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome CI](https://github.com/brandonhimpfen/awesome-ci)** – Continuous Integration tools and services.
-- **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)** – DevOps tools, platforms, and resources.
-- **[Awesome Automation](https://github.com/brandonhimpfen/awesome-automation)** – Automation tools and frameworks across use cases.
+- [Awesome CI](https://github.com/awelist/awesome-ci) – Continuous Integration tools and services.
+- [Awesome DevOps](https://github.com/awelist/awesome-devops) – DevOps tools, platforms, and resources.
+- [Awesome Automation](https://github.com/awelist/awesome-automation) – Automation tools and frameworks across use cases.
 
 ## Contribute
 
