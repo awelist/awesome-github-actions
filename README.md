@@ -75,6 +75,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [appleboy/ssh-action](https://github.com/appleboy/ssh-action) – SSH to remote servers and run commands.
 - [firebase/actions-hosting-deploy](https://github.com/firebase/actions-hosting-deploy) – Deploy to Firebase Hosting.
 
+- [z99wE/BloodSugar](https://github.com/z99wE/BloodSugar) – Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## Linting & Code Quality
 
 - [dmae97/adaptorch-action](https://github.com/dmae97/adaptorch-action) – Summarize PR size and flag possible secrets and missing test-file changes in one updated comment.
