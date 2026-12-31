@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [reviewdog/action-eslint](https://github.com/reviewdog/action-eslint) – Run ESLint and add comments to pull requests.
 - [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) – Automate code formatting and create pull requests with changes.
 - [RepoReady](https://github.com/ozgungul09/RepoReady) – GitHub Action for checking repository structure, README setup guidance, and cross-platform filename conflicts.
+- [AI PR Reviewer BYOK](https://github.com/mubarak-saeed/ai-pr-reviewer) – GitHub Action for AI-assisted pull-request reviews using Gemini, OpenAI, or Anthropic API keys, with configurable review policies, secret redaction, and inline comments.
 
 ## Automation
 
@@ -94,6 +95,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [act](https://github.com/nektos/act) – Run GitHub Actions locally for faster development and debugging.
 - [workflow-dispatch](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) – Manually trigger workflows via GitHub UI or API.
 - [cache](https://github.com/actions/cache) – Cache dependencies and build outputs for faster workflows.
+- [SuperCI](https://github.com/supercorp-ai/superci) – Open-source CI router for GitHub Actions, with a CLI for running workflows against uncommitted working-tree changes on configured runners before pushing.
 
 ## Templates & Boilerplates
 
